@@ -12,7 +12,7 @@ jobs:
     strategy:
       fail-fast: false  # Don't cancel other jobs if one fails
       matrix:
-        os: [ubuntu-latest, macos-latest]  # Windows excluded - not suitable for this pipeline
+        os: [ubuntu-24.04, macos-latest]  # Windows excluded - not suitable for this pipeline
         python-version: ["3.8", "3.9", "3.10", "3.11", "3.12"]
         exclude:
           # Reduce matrix size for faster CI
